@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TURPOTIC - Rent Cars</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="logo">TURPOTIC</div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="buy-car.html">Car</a>
+            <a href="rent.html" class="active">Rent</a>
+            <a href="motorcycles.html">Motorcycles</a>
+        </nav>
+        <div class="nav-icons">
+            <!-- أيقونة البحث (SVG) -->
+            <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <!-- أيقونة سلة التسوق (SVG) كرابط -->
+            <a href="checkout.html">
+                <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+            </a>
+            <!-- أيقونة المستخدم (SVG) -->
+            <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+        </div>
+    </header>
+
+
+    <section class="page-header rent-header">
+        <div class="header-text">
+            <p class="header-tag">PREMIUM PERFORMANCE FLEET</p>
+            <h1>Rent the<br><span class="highlight">Extraordinary</span></h1>
+            <p>A curated gallery of automotive masterpieces. Where engineering excellence meets unparalleled aesthetic design.</p>
+            <div style="display: flex; gap: 15px;">
+                <button class="btn btn-dark">Explore Fleet</button>
+                <button class="btn btn-outline">View Concierge</button>
+            </div>
+        </div>
+        <div class="header-image-wrapper">
+            <img src="img/rent-hero.png" alt="Luxury Car" class="header-image">
+        </div>
+    </section>
+
+    <main class="main-container">
+        <section class="filters-section">
+            <div class="categories">
+                <button class="cat-btn active">ALL VEHICLES</button>
+                <button class="cat-btn">SPORT</button>
+                <button class="cat-btn">EXECUTIVE</button>
+                <button class="cat-btn">OFF-ROAD</button>
+            </div>
+            <div class="sort-bar">
+                <div></div>
+                <div class="results-count">SHOWING 24 RESULTS</div>
+            </div>
+        </section>
+
+        <section class="cars-grid">
+            <!-- سيارة للإيجار 1 -->
+            <div class="car-card">
+                <div class="card-img-container">
+                    <img src="https://images.unsplash.com/photo-1503376760367-11ea8eb222a1?auto=format&fit=crop&w=600&q=80" alt="911 Carrera S" class="car-img">
+                </div>
+                <div class="card-info">
+                    <div class="rent-card-header">
+                        <div>
+                            <h3>911 CARRERA S</h3>
+                            <p class="subtitle">HERITAGE SILVER | 2024</p>
+                        </div>
+                        <div class="rent-price-box">
+                            <div class="rent-price">$450</div>
+                            <div class="rent-per-day">PER DAY</div>
+                        </div>
+                    </div>
+                    
+                    <div class="rent-divider"></div>
+                    
+                    <div class="rent-stats">
+                        <div class="rent-stat-item">
+                            <p>WEEKLY RATE</p>
+                            <h4>$2,800 <span style="font-size:10px; font-weight:normal; text-transform:none;">/ wk</span></h4>
+                        </div>
+                        <div class="rent-stat-item" style="text-align: right;">
+                            <p>TRANSMISSION</p>
+                            <h4>PDK Auto</h4>
+                        </div>
+                    </div>
+
+                    <div class="rent-duration-label">SELECT DURATION</div>
+                    <div class="duration-selector">
+                        <button class="duration-btn active">Daily</button>
+                        <button class="duration-btn">Weekly</button>
+                        <button class="duration-btn">Monthly</button>
+                    </div>
+
+                    <button class="btn-rent-now">RENT NOW</button>
+                </div>
+            </div>
+            
+            <!-- سيارة للإيجار 2 -->
+            <div class="car-card">
+                <div class="card-img-container">
+                    <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&w=600&q=80" alt="F8 Tributo" class="car-img">
+                </div>
+                <div class="card-info">
+                    <div class="rent-card-header">
+                        <div>
+                            <h3>F8 TRIBUTO</h3>
+                            <p class="subtitle">HERITAGE SILVER | 2024</p>
+                        </div>
+                        <div class="rent-price-box">
+                            <div class="rent-price">$850</div>
+                            <div class="rent-per-day">PER DAY</div>
+                        </div>
+                    </div>
+                    <div class="rent-divider"></div>
+                    <div class="rent-stats">
+                        <div class="rent-stat-item">
+                            <p>WEEKLY RATE</p>
+                            <h4>$2,800 <span style="font-size:10px; font-weight:normal;">/ wk</span></h4>
+                        </div>
+                        <div class="rent-stat-item" style="text-align: right;">
+                            <p>TRANSMISSION</p>
+                            <h4>PDK Auto</h4>
+                        </div>
+                    </div>
+                    <div class="rent-duration-label">SELECT DURATION</div>
+                    <div class="duration-selector">
+                        <button class="duration-btn active">Daily</button>
+                        <button class="duration-btn">Weekly</button>
+                        <button class="duration-btn">Monthly</button>
+                    </div>
+                    <button class="btn-rent-now">RENT NOW</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Rent Section -->
+        <section class="why-rent-section">
+            <h2 style="font-family: var(--font-heading); font-size: 24px; text-transform: uppercase;">WHY RENT FROM THE<br>GALLERY?</h2>
+            <p style="color: var(--text-gray); margin-top: 15px; font-size: 14px; max-width: 600px;">Our vehicles are more than machines—they are curated experiences. Each rental undergo a 120-point precision check to ensure absolute performance and aesthetic perfection.</p>
+            <a href="#" style="display: inline-block; margin-top: 15px; font-size: 12px; font-weight: 700; color: var(--text-dark); text-transform: uppercase;">LEARN ABOUT OUR STANDARDS &rarr;</a>
+            
+            <div class="why-rent-grid">
+                <div class="info-box">
+                    <h4>Full Coverage</h4>
+                    <p>Comprehensive premium insurance included with every high-end rental.</p>
+                </div>
+                <div class="info-box">
+                    <h4>Concierge Delivery</h4>
+                    <p>We deliver your vehicle to your doorstep or airport terminal.</p>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+     <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo">TURPOTIC</div>
+                <p>Redefining the automotive experience through curated excellence and technical precision</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>GALLERY</h4>
+                <a href="buy-car.html">Sale</a>
+                <a href="rent.html" class="active">Rent</a>
+                <a href="motorcycles.html">Motorcycles</a>
+            </div>
+            
+            <div class="footer-links">
+                <h4>SUPPORT</h4>
+                <a href="#">Contact</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of service</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>2026 TURPOTIC GALLERY. PRECISION MOTION DEFINED.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TURPOTIC - Motorcycles</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="logo">TURPOTIC</div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="buy-car.html">Car</a>
+            <a href="rent.html">Rent</a>
+            <a href="motorcycles.html" class="active">Motorcycles</a>
+        </nav>
+        <div class="nav-icons">
+            <!-- أيقونة البحث (SVG) -->
+            <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <!-- أيقونة سلة التسوق (SVG) كرابط -->
+            <a href="checkout.html">
+                <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+            </a>
+            <!-- أيقونة المستخدم (SVG) -->
+            <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="split-hero">
+        <div class="hero-left">
+            <div class="hero-content-left">
+                <h1>PRECISON<br>TWO-WHEELS.</h1>
+            <p>Curated selection of performance engineering and timeless aesthetics. From Italian speedsters to custom cruisers.</p>
+                <button class="btn btn-cta">Get Started</button>
+            </div>
+        </div>
+        <div class="hero-right">
+             <div class="hero-content-right">
+                <h2>Sell your<br><span class="highlight">Motorcycle</span></h2>
+            </div>
+        </div>
+        <div class="hero-car-image" style="max-width: 504x;">
+            <img src="img/motrbg.png" alt="Motorcycle Top View">
+        </div>
+    </section>
+
+    <main class="main-container">
+        <section class="filters-section">
+            <div class="categories">
+                <button class="cat-btn active">ALL MODELS</button>
+                <button class="cat-btn">ELECTRIC</button>
+                <button class="cat-btn">GRAND TOURING</button>
+                <button class="cat-btn">SUPER SPORT</button>
+                <button class="cat-btn">LUXURY SUV</button>
+            </div>
+            <div class="sort-bar">
+                <div class="dropdowns">
+                    <button class="sort-dropdown">BRAND: ALL <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+                    <button class="sort-dropdown">PRICE: HIGH TO LOW <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M19 12l-7 7-7-7"/></svg></button>
+                </div>
+                <div class="results-count">SHOWING 24 RESULTS</div>
+            </div>
+        </section>
+
+        <section class="cars-grid">
+            <!-- دراجة 1 -->
+            <div class="car-card">
+                <div class="card-img-container">
+                    <img src="img/mot1.png" alt="Bike 1" class="car-img">
+                    <div class="price-tag">$148,500</div>
+                </div>
+                <div class="card-info">
+                    <h3>911 CARRERA S</h3>
+                    <p class="subtitle">HERITAGE SILVER | 2024</p>
+                    <button class="btn-view">VIEW DETAILS</button>
+                </div>
+            </div>
+            <!-- دراجة 2 -->
+            <div class="car-card">
+                <div class="card-img-container">
+                    <img src="img/mot2.png" alt="Bike 2" class="car-img">
+                    <div class="price-tag">$276,000</div>
+                </div>
+                <div class="card-info">
+                    <h3>F8 TRIBUTO</h3>
+                    <p class="subtitle">HERITAGE SILVER | 2024</p>
+                    <button class="btn-view">VIEW DETAILS</button>
+                </div>
+            </div>
+            <!-- دراجة 3 -->
+            <div class="car-card">
+                <div class="card-img-container">
+                    <img src="img/mot3.png" alt="Bike 3" class="car-img">
+                    <div class="price-tag">$139,900</div>
+                </div>
+                <div class="card-info">
+                    <h3>RS E-TRON GT</h3>
+                    <p class="subtitle">HERITAGE SILVER | 2024</p>
+                    <button class="btn-view">VIEW DETAILS</button>
+                </div>
+            </div>
+            <!-- دراجة 4 -->
+            <div class="car-card">
+                <div class="card-img-container">
+                    <img src="img/mot4.png" alt="Bike 4" class="car-img">
+                    <div class="price-tag">$19,800</div>
+                </div>
+                <div class="card-info">
+                    <h3>DUCATI PANIGALE</h3>
+                    <p class="subtitle">ROSSO CORSA | 2023</p>
+                    <button class="btn-view">VIEW DETAILS</button>
+                </div>
+            </div>
+            <!-- دراجة 5 -->
+            <div class="car-card">
+                <div class="card-img-container">
+                    <img src="img/mot5.png" alt="Bike 5" class="car-img">
+                    <div class="price-tag">$25,200</div>
+                </div>
+                <div class="card-info">
+                    <h3>BMW S1000RR</h3>
+                    <p class="subtitle">ALPINE WHITE | 2024</p>
+                    <button class="btn-view">VIEW DETAILS</button>
+                </div>
+            </div>
+            <!-- دراجة 6 -->
+            <div class="car-card">
+                <div class="card-img-container">
+                    <img src="img/mot6.png" alt="Bike 6" class="car-img">
+                    <div class="price-tag">$17,500</div>
+                </div>
+                <div class="card-info">
+                    <h3>YAMAHA YZF-R1</h3>
+                    <p class="subtitle">RACING BLUE | 2023</p>
+                    <button class="btn-view">VIEW DETAILS</button>
+                </div>
+            </div>
+        </section>
+
+        <div class="pagination-section">
+            <button class="btn-explore">EXPLORE MORE INVENTORY <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+            <p class="page-indicator">PAGE 1 OF 4</p>
+        </div>
+        <!-- Footer Section -->
+        <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo">TURPOTIC</div>
+                <p>Redefining the automotive experience through curated excellence and technical precision</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>GALLERY</h4>
+                <a href="buy-car.html">Sale</a>
+                <a href="rent.html">Rent</a>
+                <a href="motorcycles.html" class="active">Motorcycles</a>
+            </div>
+            
+            <div class="footer-links">
+                <h4>SUPPORT</h4>
+                <a href="#">Contact</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of service</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>2026 TURPOTIC GALLERY. PRECISION MOTION DEFINED.</p>
+        </div>
+    </footer>
+
+    </main>
+</body>
+</html>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TURPOTIC - Buy Car</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+   
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="logo">TURPOTIC</div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="buy-car.html" class="active">Car</a>
+            <a href="rent.html">Rent</a>
+            <a href="motorcycles.html">Motorcycles</a>
+        </nav>
+        <div class="nav-icons">
+            <!-- أيقونة البحث (SVG) -->
+            <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <!-- أيقونة سلة التسوق (SVG) كرابط -->
+            <a href="checkout.html">
+                <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+            </a>
+            <!-- أيقونة المستخدم (SVG) -->
+            <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+        </div>
+    </header>
+
+    <!-- Header Section -->
+    <section class="split-hero">
+        <div class="hero-left">
+            <div class="hero-content-left">
+                <h1>Find your<br>Dream Car</h1>
+                <p>Discover premium vehicles tailored to your lifestyle. Performance, luxury, and reliability - all in one place.</p>
+                <button class="btn btn-cta">Get Started</button>
+            </div>
+        </div>
+        <div class="hero-right">
+             <div class="hero-content-right">
+                <h2>Sell your<br><span class="highlight">Car</span></h2>
+            </div>
+        </div>
+        <div class="hero-car-image" style="max-width: 504px;">
+            <img src="img/carbg.png" alt="Blue Sports Car Top View">
+        </div>
+    </section>
+
+    <!-- Main Container -->
+    <main class="main-container">
+
+        <!-- Filters Section -->
+        <section class="filters-section">
+            <div class="categories">
+                <button class="cat-btn active">ALL MODELS</button>
+                <button class="cat-btn">ELECTRIC</button>
+                <button class="cat-btn">GRAND TOURING</button>
+                <button class="cat-btn">SUPER SPORT</button>
+                <button class="cat-btn">LUXURY SUV</button>
+            </div>
+            
+            <div class="sort-bar">
+                <div class="dropdowns">
+                    <div class="dropdown-container">
+                        <button class="sort-dropdown">BRAND: ALL <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+                        <ul class="dropdown-menu">
+                            <li>ALL</li>
+                            <li>Porsche</li>
+                            <li>Ferrari</li>
+                            <li>Audi</li>
+                        </ul>
+                    </div>
+                    <div class="dropdown-container">
+                        <button class="sort-dropdown">PRICE: HIGH TO LOW <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M19 12l-7 7-7-7"/></svg></button>
+                        <ul class="dropdown-menu">
+                            <li>High to Low</li>
+                            <li>Low to High</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="results-count">SHOWING 24 RESULTS</div>
+            </div>
+        </section>
+
+        <!-- Cars Grid Section -->
+        <section class="cars-grid">
+            
+            <!-- Car Card 1 -->
+            <div class="car-card">
+                <div class="card-img-container">
+                    <img src="img/card1.png" alt="911 Carrera S" class="car-img">
+                    <div class="price-tag">$148,500</div>
+                </div>
+                <div class="card-info">
+                    <h3>911 CARRERA S</h3>
+                    <p class="subtitle">HERITAGE SILVER | 2024</p>
+                    <div class="specs">
+                        <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 4.5s</span>
+                    </div>
+                    <button class="btn-view">VIEW DETAILS</button>
+                </div>
+            </div>
+
+            <!-- Car Card 2 -->
+            <div class="car-card">
+                <div class="card-img-container">
+                    <img src="img/card2.png" alt="F8 Tributo" class="car-img">
+                    <div class="price-tag">$276,000</div>
+                </div>
+                <div class="card-info">
+                    <h3>F8 TRIBUTO</h3>
+                    <p class="subtitle">HERITAGE SILVER | 2024</p>
+                    <div class="specs">
+                        <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 2.9s</span>
+                    </div>
+                    <button class="btn-view">VIEW DETAILS</button>
+                </div>
+            </div>
+
+            <!-- Car Card 3 -->
+            <div class="car-card">
+                <div class="card-img-container">
+                    <img src="img/card3.png" alt="RS E-TRON GT" class="car-img">
+                    <div class="price-tag">$139,900</div>
+                </div>
+                <div class="card-info">
+                    <h3>RS E-TRON GT</h3>
+                    <p class="subtitle">HERITAGE SILVER | 2024</p>
+                    <div class="specs">
+                        <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path></svg> 3.1s</span>
+                    </div>
+                    <button class="btn-view">VIEW DETAILS</button>
+                </div>
+            </div>
+
+            <!-- Car Card 4 -->
+            <div class="car-card">
+                <div class="card-img-container">
+                    <img src="img/card4.png" alt="Vantage V8" class="car-img">
+                    <div class="price-tag">$165,500</div>
+                </div>
+                <div class="card-info">
+                    <h3>VANTAGE V8</h3>
+                    <p class="subtitle">HERITAGE SILVER | 2024</p>
+                    <div class="specs">
+                        <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 3.6s</span>
+                    </div>
+                    <button class="btn-view">VIEW DETAILS</button>
+                </div>
+            </div>
+
+            <!-- Car Card 5 -->
+            <div class="car-card">
+                <div class="card-img-container">
+                    <img src="img/card5.png" alt="Cayman GT4" class="car-img">
+                    <div class="price-tag">$102,500</div>
+                </div>
+                <div class="card-info">
+                    <h3>CAYMAN GT4</h3>
+                    <p class="subtitle">HERITAGE SILVER | 2024</p>
+                    <div class="specs">
+                        <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 4.2s</span>
+                    </div>
+                    <button class="btn-view">VIEW DETAILS</button>
+                </div>
+            </div>
+
+            <!-- Car Card 6 -->
+            <div class="car-card">
+                <div class="card-img-container">
+                    <img src="img/card6.png" alt="Huracan ST" class="car-img">
+                    <div class="price-tag">$104,500</div>
+                </div>
+                <div class="card-info">
+                    <h3>HURACÁN ST</h3>
+                    <p class="subtitle">HERITAGE SILVER | 2024</p>
+                    <div class="specs">
+                        <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 3.0s</span>
+                    </div>
+                    <button class="btn-view">VIEW DETAILS</button>
+                </div>
+            </div>
+            
+        </section>
+
+        <!-- Pagination / Load More -->
+        <div class="pagination-section">
+            <button class="btn-explore">EXPLORE MORE INVENTORY <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+            <p class="page-indicator">PAGE 1 OF 4</p>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo">TURPOTIC</div>
+                <p>Redefining the automotive experience through curated excellence and technical precision</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>GALLERY</h4>
+                <a href="buy-car.html">Sale</a>
+                <a href="#">Rent</a>
+                <a href="#">Motorcycles</a>
+            </div>
+            
+            <div class="footer-links">
+                <h4>SUPPORT</h4>
+                <a href="#">Contact</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of service</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>2026 TURPOTIC GALLERY. PRECISION MOTION DEFINED.</p>
+        </div>
+    </footer>
+
+    <!-- ربط ملف الجافاسكريبت -->
+    <script src="script.js"></script>
+</body>
+</html>
